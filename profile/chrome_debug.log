@@ -1,0 +1,19 @@
+[24056:9876:0918/101159.198:INFO:components\enterprise\browser\controller\chrome_browser_cloud_management_controller.cc:206] No machine level policy manager exists.
+[24056:9876:0918/101159.809:INFO:CONSOLE:0] "Error with Permissions-Policy header: Parse of permissions policy failed because of errors reported by structured header parser.", source:  (0)
+[24056:9876:0918/101159.845:ERROR:mojo\public\cpp\bindings\lib\interface_endpoint_client.cc:732] Message 1 rejected by interface blink.mojom.WidgetHost
+[24056:9876:0918/101159.845:ERROR:mojo\public\cpp\bindings\lib\interface_endpoint_client.cc:732] Message 1 rejected by interface blink.mojom.WidgetHost
+[24056:9876:0918/101159.972:INFO:CONSOLE:2] "Desactivamos los logs", source: https://calculadoras.trabajo.gob.ec/main-4TECH3XR.js (2)
+[24056:9876:0918/101201.201:INFO:CONSOLE:685] "Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://fonts.gstatic.com/s/roboto/v18/KFOmCnqEu92Fr1Mu4mxK.woff2", source: https://www.gstatic.com/recaptcha/releases/44LqIOwVrGhp2lJ3fODa493O/recaptcha__es.js (685)
+[24056:9876:0918/101201.201:INFO:CONSOLE:685] "Slow network is detected. See https://www.chromestatus.com/feature/5636954674692096 for more details. Fallback font will be used while loading: https://fonts.gstatic.com/s/roboto/v18/KFOlCnqEu92Fr1MmEU9fBBc4.woff2", source: https://www.gstatic.com/recaptcha/releases/44LqIOwVrGhp2lJ3fODa493O/recaptcha__es.js (685)
+[24056:9876:0918/101202.395:INFO:CONSOLE:0] "Error with Permissions-Policy header: Parse of permissions policy failed because of errors reported by structured header parser.", source:  (0)
+[24056:9876:0918/101202.444:INFO:CONSOLE:2] "Desactivamos los logs", source: https://calculadoras.trabajo.gob.ec/main-4TECH3XR.js (2)
+[24056:9876:0918/101204.150:ERROR:components\device_event_log\device_event_log_impl.cc:198] [10:12:04.151] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: No se ha encontrado el elemento. (0x490)
+[24056:12588:0918/101204.190:ERROR:google_apis\gcm\engine\connection_handler_impl.cc:408] Received message of invalid type 84
+[24056:12588:0918/101204.190:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -4
+[24056:12588:0918/101204.679:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+[24056:9876:0918/101210.701:INFO:CONSOLE:2] "The provided value 'text/plain' is not a valid enum value of type XMLHttpRequestResponseType.", source: https://calculadoras.trabajo.gob.ec/chunk-2ARKDBLQ.js (2)
+[24056:12588:0918/101226.272:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: QUOTA_EXCEEDED
+[24056:12588:0918/101231.755:ERROR:google_apis\gcm\engine\connection_handler_impl.cc:408] Received message of invalid type 84
+[24056:12588:0918/101231.756:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -4
+[24056:12588:0918/101314.259:ERROR:google_apis\gcm\engine\connection_handler_impl.cc:408] Received message of invalid type 84
+[24056:12588:0918/101314.259:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -4

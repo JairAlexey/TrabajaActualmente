@@ -1,0 +1,14 @@
+streamlit
+pytrends
+undetected-chromedriver
+python-dotenv
+selenium 
+openpyxl
+xlwings
+setuptools
+pyodbc
+streamlit-option-menu
+streamlit-elements
+python-pptx
+matplotlib
+dropbox
